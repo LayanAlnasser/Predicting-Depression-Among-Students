@@ -1,5 +1,5 @@
-# Predicting-Depression-Among-Students
-# Machine Learning Approaches for Predicting Depression Among Students
+# Predicting Depression Among Students
+
 
 This project compares five machine learning models for predicting the depression label in the Student Depression Dataset. It explores how academic pressure, financial stress, and lifestyle factors are associated with the label.
 
